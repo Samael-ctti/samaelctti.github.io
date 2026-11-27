@@ -1,0 +1,9 @@
+- label: Work
+  url: /work/
+  icon: work.svg
+- label: writing.txt
+  url: /writing/
+  icon: writing.svg
+- label: About me.rtf
+  url: /about/
+  icon: about.svg
