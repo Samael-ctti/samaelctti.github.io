@@ -1,0 +1,29 @@
+:root {
+  --bg: #ffffff;
+  --fg: #111111;
+  --font: "Courier New", monospace;
+  --space: 1.5rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font);
+  line-height: 1.2;
+}
+
+main {
+  padding: var(--space);
+  max-width: 70ch;
+}
+
+h1 {
+  font-size: 1rem;
+  font-weight: normal;
+  margin: 0;
+}
