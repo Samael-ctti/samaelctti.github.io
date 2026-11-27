@@ -1,9 +1,9 @@
-- label: Work
+- label: work.jpeg
   url: /work/
   icon: work.svg
 - label: writing.txt
   url: /writing/
   icon: writing.svg
-- label: About me.rtf
+- label: about_me.rtf
   url: /about/
   icon: about.svg
