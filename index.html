@@ -1,6 +1,14 @@
 ---
 layout: default
 ---
-<main>
-  <h1> trying out idk wtf still v2</h1>
+<main class="desktop">
+  <h1 class="visually-hidden">{{ site.data.site.name }}</h1>
+  <nav class="icons" aria-label="Main">
+    {% for item in site.data.nav %}
+      <a class="icon" href="{{ item.url | relative_url }}">
+        <img src="{{ '/assets/img/icons/' | append: item.icon | relative_url }}" alt="">
+        <span>{{ item.label }}</span>
+      </a>
+    {% endfor %}
+  </nav>
 </main>
